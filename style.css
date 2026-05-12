@@ -1,0 +1,259 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #121212;
+    color: white;
+    line-height: 1.6;
+}
+
+header {
+    background: #1f1f1f;
+    text-align: center;
+    padding: 25px;
+    border-bottom: 2px solid #333;
+}
+
+header h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    padding: 10px 15px;
+    background: #2d2d2d;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: #4caf50;
+}
+
+main {
+    width: 90%;
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+.card {
+    background: #1e1e1e;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.5);
+}
+
+.card h2 {
+    margin-bottom: 20px;
+    color: #4caf50;
+}
+
+.main-photo {
+    width: 100%;
+    max-width: 150px;
+    display: block;
+    margin: 20px 0;
+    border-radius: 15px;
+}
+
+ul, ol {
+    margin-left: 25px;
+    margin-top: 15px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #1f1f1f;
+    margin-top: 40px;
+    border-top: 2px solid #333;
+}
+.bio-photo {
+    width: 150px;
+    display: block;
+    margin: 20px 0;
+    border-radius: 15px;
+}
+.left-photo {
+    width: 200px;
+    float: left;
+    margin-right: 20px;
+    border-radius: 15px;
+}
+.gym-photo {
+    width: 200px;
+    float: right;
+    margin-left: 20px;
+    border-radius: 15px;
+}
+/* HERO */
+
+.hero-banner {
+    height: 500px;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.6),
+    rgba(0,0,0,0.6)),
+    url("images/fider.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    border-bottom: 3px solid #4caf50;
+}
+
+.hero-text {
+    max-width: 700px;
+    padding: 20px;
+}
+
+.hero-text h2 {
+    font-size: 50px;
+    margin-bottom: 20px;
+    color: #4caf50;
+}
+
+.hero-text p {
+    font-size: 20px;
+}
+
+/* СЕКЦІЇ */
+
+.fishing-section,
+.carp-section {
+    width: 90%;
+    max-width: 1200px;
+
+    margin: 60px auto;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 40px;
+    color: #4caf50;
+}
+
+/* РЯДИ */
+
+.content-row {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+
+    margin-bottom: 60px;
+
+    background: #1b1b1b;
+
+    padding: 30px;
+
+    border-radius: 20px;
+
+    box-shadow: 0 0 15px rgba(0,0,0,0.5);
+}
+
+.reverse {
+    flex-direction: row-reverse;
+}
+
+/* ФОТО */
+
+.fishing-photo {
+    width: 350px;
+    border-radius: 20px;
+
+    transition: 0.4s;
+}
+
+.fishing-photo:hover {
+    transform: scale(1.03);
+}
+
+/* ТЕКСТ */
+
+.text-block {
+    flex: 1;
+}
+
+.text-block p {
+    margin-bottom: 20px;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* ГАЛЕРЕЯ */
+
+.gallery {
+    width: 90%;
+    max-width: 1200px;
+
+    margin: 80px auto;
+}
+
+.gallery-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 20px;
+}
+
+.gallery-grid img {
+
+    width: 100%;
+    height: 250px;
+
+    object-fit: cover;
+
+    border-radius: 20px;
+
+    transition: 0.4s;
+
+    cursor: pointer;
+}
+
+.gallery-grid img:hover {
+
+    transform: scale(1.25);
+
+    z-index: 10;
+
+    position: relative;
+
+    box-shadow: 0 0 25px rgba(0,0,0,0.7);
+}
+
+/* ФІНАЛЬНЕ ФОТО */
+
+.final-photo {
+    width: 90%;
+    max-width: 1000px;
+
+    margin: 80px auto;
+}
+
+.final-photo img {
+    width: 100%;
+
+    border-radius: 25px;
+
+    box-shadow: 0 0 20px rgba(0,0,0,0.6);
+}
+
+/* FOOTER */
+
+footer {
+    margin-top: 60px;
+}
